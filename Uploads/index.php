@@ -1,0 +1,1 @@
+<?php // Larang akses direktori ?>
